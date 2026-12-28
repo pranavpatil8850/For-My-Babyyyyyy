@@ -1,0 +1,409 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #fff7fa, #ffe3ed, #fff0f5);
+  overflow-x: hidden;
+}
+
+.welcome-card {
+  width: 100%;
+  max-width: 480px;
+  padding: 45px 30px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid #ffd3e1;
+  border-radius: 28px;
+  box-shadow: 0 15px 45px rgba(226, 126, 160, 0.15);
+  position: relative;
+  z-index: 2;
+  animation: appear 1s ease;
+}
+
+.heart-icon {
+  font-size: 65px;
+  margin-bottom: 20px;
+  animation: heartbeat 1.5s infinite;
+}
+
+.small-text {
+  color: #c47b96;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+h1 {
+  color: #d85b86;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  color: #e58aa9;
+  font-size: 19px;
+  margin-bottom: 25px;
+}
+
+.message {
+  color: #765866;
+  font-size: 15px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+}
+
+.question {
+  color: #d85b86;
+  font-weight: 600;
+  margin-bottom: 25px;
+}
+
+button {
+  border: none;
+  padding: 15px 28px;
+  border-radius: 50px;
+  background: linear-gradient(135deg, #f5a4bf, #df7199);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(220, 113, 153, 0.3);
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 22px rgba(220, 113, 153, 0.4);
+}
+
+.footer-text {
+  margin-top: 30px;
+  font-size: 12px;
+  color: #bd8b9f;
+}
+
+.floating-heart {
+  position: fixed;
+  bottom: -30px;
+  color: #ed9ab8;
+  pointer-events: none;
+  animation: floatUp linear forwards;
+  z-index: 1;
+}
+
+@keyframes floatUp {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+@keyframes heartbeat {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Apology Letter */
+
+.hidden {
+  display: none !important;
+}
+
+.apology-card {
+  width: 100%;
+  max-width: 560px;
+  padding: 40px 32px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #ffd3e1;
+  border-radius: 28px;
+  box-shadow: 0 15px 45px rgba(226, 126, 160, 0.15);
+  position: relative;
+  z-index: 2;
+  animation: appear 0.8s ease;
+}
+
+.letter-heart {
+  font-size: 55px;
+  margin-bottom: 12px;
+}
+
+.letter-subtitle {
+  color: #c47b96;
+  margin-bottom: 15px;
+}
+
+.apology-card h1 {
+  font-size: 28px;
+  margin-bottom: 25px;
+}
+
+.letter-content {
+  text-align: left;
+  color: #765866;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.letter-content p {
+  margin-bottom: 17px;
+}
+
+.special-message {
+  color: #d85b86;
+  font-weight: bold;
+  text-align: center;
+  margin-top: 25px;
+}
+
+.signature {
+  color: #d85b86;
+  font-weight: 600;
+  text-align: right;
+  margin-top: 25px;
+}
+
+#surpriseBtn {
+  margin-top: 20px;
+}
+
+@media (max-width: 480px) {
+  .apology-card {
+    padding: 30px 22px;
+  }
+
+  .apology-card h1 {
+    font-size: 24px;
+  }
+}
+
+/* Final Surprise Screen */
+
+.final-card {
+  width: 100%;
+  max-width: 560px;
+  padding: 40px 30px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #ffd3e1;
+  border-radius: 28px;
+  box-shadow: 0 15px 45px rgba(226, 126, 160, 0.15);
+  position: relative;
+  z-index: 2;
+  animation: appear 0.8s ease;
+}
+
+.big-heart {
+  font-size: 75px;
+  animation: heartbeat 1.5s infinite;
+  margin-bottom: 15px;
+}
+
+.final-subtitle {
+  color: #c47b96;
+  margin-bottom: 12px;
+}
+
+.final-card h1 {
+  font-size: 32px;
+}
+
+.final-intro,
+.final-message {
+  color: #765866;
+  line-height: 1.8;
+  margin: 20px 0;
+}
+
+.promise-box {
+  background: #fff3f7;
+  padding: 22px 18px;
+  border-radius: 20px;
+  margin: 25px 0;
+  text-align: left;
+}
+
+.promise-box h2 {
+  text-align: center;
+  font-size: 20px;
+  color: #d85b86;
+  margin-bottom: 20px;
+}
+
+.promise {
+  color: #765866;
+  padding: 12px 5px;
+  border-bottom: 1px solid #f9dce6;
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+.promise:last-child {
+  border-bottom: none;
+}
+
+.final-question {
+  color: #d85b86;
+  font-size: 21px;
+  line-height: 1.5;
+  margin-top: 25px;
+}
+
+.final-signature {
+  color: #d85b86;
+  font-weight: 600;
+  line-height: 1.8;
+  text-align: right;
+  margin: 25px 0;
+}
+
+.hug-message {
+  color: #d85b86;
+  font-weight: bold;
+  margin-top: 20px;
+  line-height: 1.7;
+}
+
+@media (max-width: 480px) {
+  .final-card {
+    padding: 30px 20px;
+  }
+
+  .final-card h1 {
+    font-size: 26px;
+  }
+}
+
+/* Reasons and Secret Letter */
+
+.reasons-section,
+.secret-section {
+  margin-top: 35px;
+  padding: 22px 15px;
+  background: #fff5f8;
+  border-radius: 20px;
+}
+
+.reasons-section h2,
+.secret-section h2 {
+  color: #d85b86;
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.reasons-section p,
+.secret-section p {
+  color: #896879;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.reasons-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.reason {
+  padding: 13px 8px;
+  font-size: 13px;
+  background: white;
+  color: #d85b86;
+  border: 1px solid #f7c5d7;
+  box-shadow: none;
+}
+
+.reason:hover {
+  background: #ffe5ef;
+  transform: translateY(-3px);
+}
+
+.reason-message {
+  margin-top: 20px;
+  font-weight: 600;
+  color: #d85b86 !important;
+  min-height: 45px;
+}
+
+.secret-section {
+  margin-bottom: 15px;
+}
+
+.secret-letter {
+  background: white;
+  border: 1px dashed #efa8c0;
+  border-radius: 15px;
+  padding: 20px;
+  margin-top: 20px;
+  animation: appear 0.7s ease;
+}
+
+.secret-letter h2 {
+  margin-bottom: 15px;
+}
+
+.secret-letter h3 {
+  color: #d85b86;
+  font-size: 17px;
+  margin: 15px 0;
+}
+
+#secretBtn {
+  margin-top: 15px;
+  font-size: 14px;
+}
+
+@media (max-width: 380px) {
+  .reasons-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Magical hug animation */
+
+.hug-burst {
+  position: fixed;
+  z-index: 10;
+  pointer-events: none;
+  bottom: 15%;
+  left: 50%;
+  font-size: 28px;
+  animation: hugFloat 2.5s ease-out forwards;
+}
+
+@keyframes hugFloat {
+  from {
+    transform: translate(-50%, 0) scale(0.5);
+    opacity: 1;
+  }
+  to {
+    transform: translate(calc(-50% + var(--move)), -75vh) rotate(25deg)
+      scale(1.5);
+    opacity: 0;
+  }
+}
